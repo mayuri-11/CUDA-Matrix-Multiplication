@@ -1,0 +1,7 @@
+matrix_mul
+*.exe
+*.out
+*.o
+*.obj
+*.log
+.vscode/
